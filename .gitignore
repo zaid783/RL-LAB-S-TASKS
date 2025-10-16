@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
