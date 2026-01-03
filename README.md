@@ -1,4 +1,4 @@
-# Reinforcement Learning Labs
+# FROZEN_LAKE
 
 A starter repository for Reinforcement Learning projects, featuring an interactive Frozen Lake environment built with Gymnasium and OpenAI Gym standards.
 
